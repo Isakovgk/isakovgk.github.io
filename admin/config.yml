@@ -1,0 +1,23 @@
+backend:
+  name: turbo-github
+  turbo_site_id: 8a0f3233-8f56-4d11-bb4d-7559af0b5ed0
+
+locale: ru
+
+site_url: https://isakovgk.github.io
+display_url: https://isakovgk.github.io
+
+media_folder: "assets/images"
+public_folder: "/assets/images"
+
+collections:
+  - name: "cases"
+    label: "Кейсы"
+    folder: "content/cases"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Название", name: "title", widget: "string"}
+      - {label: "Дата", name: "date", widget: "datetime"}
+      - {label: "Изображение", name: "image", widget: "image", required: false}
+      - {label: "Описание", name: "body", widget: "markdown"}
